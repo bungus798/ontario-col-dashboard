@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+
+# StatCan downloads are 20-280 MB; re-download them with curl (see README). Only the cleaned table is committed.
+data/external/
